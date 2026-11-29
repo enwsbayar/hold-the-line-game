@@ -4,7 +4,7 @@
 
 > A 2D isometric auto-battle card placement game — place your fighters, hold the line.
 
-[![Play Online](https://img.shields.io/badge/Play%20Online-netlify-00C7B7?style=for-the-badge&logo=netlify)](https://hold-the-line-game.netlify.app)
+[![Play Online](https://img.shields.io/badge/Play%20Online-bayo.studio-00C7B7?style=for-the-badge)](https://bayo.studio/hold-the-line/)
 
 ---
 
